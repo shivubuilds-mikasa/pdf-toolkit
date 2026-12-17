@@ -2,7 +2,6 @@
   <img src="assets/app_icon.png" alt="PDF Toolkit app icon" width="112" />
 </p>
 
-
 <h1 align="center">PDF Toolkit</h1>
 
 <p align="center">
