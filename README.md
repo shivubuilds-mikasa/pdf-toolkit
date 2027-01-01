@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://github.com/shivubuilds-mikasa/pdf-toolkit/releases/latest">
-
     <img src="https://img.shields.io/github/v/release/shivubuilds-mikasa/pdf-toolkit?label=latest%20release&color=8b7bff" alt="Latest release" />
   </a>
   <img src="https://img.shields.io/badge/Flutter-3.44.9-02569B?logo=flutter&logoColor=white" alt="Built with Flutter" />
